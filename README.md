@@ -13,11 +13,13 @@ quality metrics, FAA / TBR biomarker preservation, and CPU vs GPU compute simula
 - Node.js 18+ and npm
 - VS Code with the *Python* extension
 
+
 ## 2. Open in VS Code
 ```
 code EEG_Denoising_NEMAR_Dashboard
 ```
 Open two terminals (Terminal > New Terminal, then the split icon).
+
 
 ## 3. Backend (terminal 1)
 ```
