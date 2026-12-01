@@ -33,6 +33,7 @@ uvicorn app.main:app --reload --port 8000
 Check http://localhost:8000/api/health and the docs at http://localhost:8000/docs.
 In VS Code: Ctrl+Shift+P > "Python: Select Interpreter" > choose `backend/.venv`.
 
+
 ## 4. Frontend (terminal 2)
 ```
 cd frontend
