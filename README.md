@@ -42,6 +42,7 @@ npm run dev
 ```
 Open http://localhost:5173 (Vite proxies `/api` to port 8000).
 
+
 ## 5. Using the dashboard
 1. **Signal Lab** – pick group, input SNR, channel; overlay raw / noisy / denoised traces and PSDs.
 2. **Benchmark** – runs all 4 SNR levels x 6 configs x both groups; SNR gain, RMSE, PRD, r, band-power errors.
