@@ -79,6 +79,7 @@ pytest -q
 - GPU numbers are **simulated** from measured CPU time (divide by 3.92 / 18.09). Replace
   `backend/app/backends.py` with real CuPy kernels to measure on hardware.
 
+
 ## Layout
 ```
 backend/   FastAPI service (app/config, eeg_sim, noise, denoise, metrics, backends, nemar, pipeline, main)
