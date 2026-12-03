@@ -6,7 +6,7 @@ quality metrics, FAA / TBR biomarker preservation, and CPU vs GPU compute simula
 > Research / education tool. Not a diagnostic device. Default data is **synthetic**
 > (19-ch 10-20 montage, 256 Hz, 10 s epochs) with simulated MDD-vs-HC differences/.
 > Real NEMAR data is optional (see step 6).
-
+> 
 
 ## 1. Prerequisites
 - Python 3.10+  (3.11 recommended)
