@@ -8,7 +8,6 @@ quality metrics, FAA / TBR biomarker preservation, and CPU vs GPU compute simula
 > Real NEMAR data is optional (see step 6).
 
 
-
 ## 1. Prerequisites
 - Python 3.10+  (3.11 recommended)
 - Node.js 18+ and npm
