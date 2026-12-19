@@ -20,6 +20,7 @@ code EEG_Denoising_NEMAR_Dashboard
 Open two terminals (Terminal > New Terminal, then the split icon).
 
 
+
 ## 3. Backend (terminal 1)
 ```
 cd backend
